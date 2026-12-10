@@ -39,6 +39,9 @@
             color: #FFFFFF;
             background-color: #0066FF;
         }
+        .auto-style8 {
+            height: 23px;
+        }
     </style>
 </head>
 <body>
@@ -111,15 +114,15 @@
                 <tr>
                     <td class="auto-style6"></td>
                     <td class="auto-style6">
-                        <asp:Button ID="btnGui" runat="server" Height="57px" Text="Gửi" Width="82px" />
-                        <asp:Button ID="btnLamLai" runat="server" Height="57px" Text="Làm Lại" Width="82px" />
+                        <asp:Button ID="btnGui" runat="server" Height="57px" OnClick="btnGui_Click" Text="Gửi" Width="82px" />
+                        <asp:Button ID="btnLamLai" runat="server" Height="57px" Text="Làm Lại" Width="82px" OnClick="btnLamLai_Click" />
                     </td>
                 </tr>
                 <tr>
                     <td class="auto-style7" colspan="2">KẾT QUẢ ĐĂNG KÝ</td>
                 </tr>
                 <tr>
-                    <td colspan="2">
+                    <td colspan="2" class="auto-style8">
                         <asp:Label ID="lblThongTin" runat="server" Text="Label"></asp:Label>
                     </td>
                 </tr>
